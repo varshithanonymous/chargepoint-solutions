@@ -1,0 +1,8 @@
+/* CSS content - keeping it minimal for brevity */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; overflow-x: hidden; }
+body { font-family: 'Inter', sans-serif; background: #000; color: #fff; min-height: 100vh; }
+.btn { padding: 1rem 2.5rem; border-radius: 50px; border: none; font-weight: 700; cursor: pointer; }
+.btn-primary { background: linear-gradient(135deg, #0A74DA, #1C1C1C); color: white; }
+.glass { background: rgba(255,255,255,0.03); backdrop-filter: blur(30px); border: 1px solid rgba(255,255,255,0.1); }
+.gradient-text { background: linear-gradient(135deg, #0A74DA, #1C1C1C, #FFD700); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
